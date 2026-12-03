@@ -8,7 +8,7 @@
 # 
 # Example usage for GenericBanner component.
 
-banner_show: true  # (true/false) Show or hide this banner
+banner_show: false  # (true/false) Show or hide this banner
 banner_text: "The Cancer Moonshot Biobank (CMB) data currently at CTDC is preliminary. As additional data is prepared and validated, it will be released to CTDC in stages until complete. CMB data will ultimately cover over 1,000 participants."
 banner_style:
   background: "#E8F1F7"    # Light blue background
